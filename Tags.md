@@ -20,5 +20,6 @@
 | **Comment**          | COMM       | *              | ©cmt                           | COMMENT                    | WM/Comments                      |
 
 *(1) configurable*
+
 *(2) multiple genres are not widely supported by music players, so NTag saves only the first one*
 
