@@ -1,5 +1,3 @@
-# User Interface
-
 ## Toolbar
 
 ![](images/ntag_toolbar.png)
