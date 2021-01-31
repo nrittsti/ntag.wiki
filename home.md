@@ -6,11 +6,11 @@
 
 [Flatpak](Flatpak)
 
-Use Cases
+## Use Cases
 
-[Get rid of unwanted tags](Use Cases#get-rid-of-unwanted-tags)
+[Get rid of unwanted tags](Use-Cases#get-rid-of-unwanted-tags)
 
-FAQ
+## FAQ
 
 [What do the status letters mean?](FAQ#what-do-the-status-letters-mean)
 
