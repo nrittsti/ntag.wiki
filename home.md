@@ -9,6 +9,7 @@
 ## Use Cases
 
 [Get rid of unwanted tags](Use-Cases#get-rid-of-unwanted-tags)
+
 [Shrink embedded artwork](Use-Cases#shrink-embedded-artwork)
 
 ## FAQ
