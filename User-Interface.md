@@ -134,3 +134,40 @@ Displays some useful logging information from internal audio file processing.
 7. Playtime of selected files
 8. Size of selected files. 
 9. Directory path. Click to open that directory in your default file manager.
+
+## Keyboard shortcuts
+
+| Shortcut | Action |
+| -------- | ------ |
+| `CTRL + O` | Open directory |
+| `CTRL + S` | Save files |
+| `CTRL + A` | Adjust artwork |
+| `CTRL + R` | Rename files |
+| `CTRL + N` | Number tracks |
+| `CTRL + I` | Open settings |
+| `CTRL + E` | Hide / show editor |
+| `CTRL + Q` | Quit |
+| `F5` | Refresh the file list (re-apply current filter) |
+
+## Settings
+
+The settings dialog (`CTRL + I`) groups options by tab:
+
+**General** — theme (light/dark, requires restart), language (requires restart),
+binary vs. decimal file size units, default rename pattern, strip unsafe file
+name characters, genre favorites, date format.
+
+**Scanner** — whether to scan subfolders, show directory scan errors, and which
+missing-tag warnings to display.
+
+**MP3** — write ID3v1.1, write ID3v2.3 vs. ID3v2.4, POPM rating frame options,
+frame blacklist, release date mapping.
+
+**MP4 / OGG / FLAC / WMA** — per-format rating conversion tables.
+
+**Artwork** — default image format (JPG/PNG), quality, max size, max resolution
+and whether to enforce a single artwork per file. These values also apply when
+loading/pasting new artwork in the editor.
+
+**Lyrics** — search provider URLs. One URL per line; `input` is replaced by
+`title artist` when you click a provider link in the lyrics panel.
